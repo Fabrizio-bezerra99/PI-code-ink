@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Financeiro - Code & Ink Studio</title>
+
+  <link rel="stylesheet" href="proj/css/financeiro.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+
+    <h1>CODE & INK STUDIO</h1>
+
+    <nav>
+      <a href="admin.html">Dashboard</a>
+      <a href="pendentes.html">Pendentes</a>
+      <a href="calendario.html">Calendário</a>
+      <a href="financeiro.html">Financeiro</a>
+      <a href="logout.html">Sair</a>
+    </nav>
+
+    <hr>
+
+  </header>
+
+  <!-- TÍTULO -->
+  <section class="page-title">
+
+    <h2>Painel Financeiro</h2>
+
+    <p>
+      Controle de pagamentos, faturamento e serviços realizados.
+    </p>
+
+  </section>
+
+  <!-- RESUMO -->
+  <main>
+
+    <section class="cards-container">
+
+      <div class="finance-card">
+
+        <h3>Faturamento Mensal</h3>
+
+        <p class="value">
+          R$ 18.450,00
+        </p>
+
+      </div>
+
+      <div class="finance-card">
+
+        <h3>Pagamentos Pendentes</h3>
+
+        <p class="value warning">
+          R$ 2.300,00
+        </p>
+
+      </div>
+
+      <div class="finance-card">
+
+        <h3>Tattoos Concluídas</h3>
+
+        <p class="value">
+          42
+        </p>
+
+      </div>
+
+    </section>
+
+    <hr>
+
+    <!-- TABELA -->
+    <section>
+
+      <h3>Últimos Pagamentos</h3>
+
+      <div class="table-container">
+
+        <table>
+
+          <thead>
+
+            <tr>
+              <th>Cliente</th>
+              <th>Tatuador</th>
+              <th>Data</th>
+              <th>Valor</th>
+              <th>Status</th>
+            </tr>
+
+          </thead>
+
+          <tbody>
+
+            <tr>
+              <td>João Pedro</td>
+              <td>Rafael</td>
+              <td>12/06/2026</td>
+              <td>R$ 850,00</td>
+              <td>
+                <span class="status paid">
+                  PAGO
+                </span>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Amanda Souza</td>
+              <td>Marina</td>
+              <td>13/06/2026</td>
+              <td>R$ 450,00</td>
+              <td>
+                <span class="status pending">
+                  PENDENTE
+                </span>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Carlos Eduardo</td>
+              <td>Caio</td>
+              <td>14/06/2026</td>
+              <td>R$ 1.200,00</td>
+              <td>
+                <span class="status paid">
+                  PAGO
+                </span>
+              </td>
+            </tr>
+
+          </tbody>
+
+        </table>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+
+    <p>
+      © 2026 Code & Ink Studio - Painel Administrativo
+    </p>
+
+  </footer>
+
+</body>
+</html>

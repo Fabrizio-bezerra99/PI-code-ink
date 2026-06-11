@@ -1,0 +1,170 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* BODY */
+body {
+  background: #0f0f12;
+  color: #eaeaea;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  color: #ff2d55;
+  margin-bottom: 15px;
+  letter-spacing: 2px;
+}
+
+/* MENU */
+nav {
+  margin-bottom: 15px;
+}
+
+nav a {
+  color: #eaeaea;
+  text-decoration: none;
+  margin: 0 10px;
+  transition: 0.3s;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #ff2d55;
+}
+
+/* LINHA */
+hr {
+  border: none;
+  height: 1px;
+  background: #2a2a33;
+  margin: 20px 0;
+}
+
+/* TÍTULO */
+.page-title {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.page-title h2 {
+  color: #ff2d55;
+  margin-bottom: 10px;
+}
+
+.page-title p {
+  color: #cfcfcf;
+}
+
+/* CALENDÁRIO */
+.calendar-container {
+  width: 100%;
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+/* CARD DO DIA */
+.day-card {
+  background: #1a1a20;
+  border-radius: 12px;
+  border: 1px solid #2a2a33;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(255, 45, 85, 0.12);
+}
+
+/* DATA */
+.date {
+  background: #ff2d55;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* AGENDAMENTO */
+.appointment {
+  padding: 20px;
+  border-bottom: 1px solid #2a2a33;
+}
+
+.appointment:last-child {
+  border-bottom: none;
+}
+
+/* HORÁRIO */
+.appointment h3 {
+  color: #ff2d55;
+  margin-bottom: 12px;
+  font-size: 18px;
+}
+
+/* PARÁGRAFOS */
+.appointment p {
+  color: #cfcfcf;
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+
+.appointment strong {
+  color: #fff;
+}
+
+/* STATUS */
+.status {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 7px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* CONFIRMADO */
+.confirmed {
+  background: rgba(40, 199, 111, 0.15);
+  color: #28c76f;
+  border: 1px solid #28c76f;
+}
+
+/* PENDENTE */
+.pending {
+  background: rgba(255, 174, 0, 0.12);
+  color: #ffae00;
+  border: 1px solid #ffae00;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  margin-top: 30px;
+  color: #888;
+  font-size: 14px;
+}
+
+/* RESPONSIVO */
+@media(max-width: 768px) {
+
+  nav a {
+    display: inline-block;
+    margin: 8px;
+  }
+
+  .calendar-container {
+    grid-template-columns: 1fr;
+  }
+
+}

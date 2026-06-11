@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Feedbacks - Code & Ink Studio</title>
+
+  <link rel="stylesheet" href="proj/css/feedbacks.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+
+    <div class="logo">
+      CODE & INK
+    </div>
+
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="agendamentos.html">Agendamentos</a>
+      <a href="tatuadores.html">Tatuadores</a>
+      <a href="contato.html">Contatos</a>
+      <a href="feedbacks.html">Feedbacks</a>
+      <a href="login.html">Login</a>
+      <a href="logout.html">Sair</a>
+
+    </nav>
+
+  </header>
+
+  <!-- CONTAINER -->
+  <main class="feedback-container">
+
+    <h1>Avalie Seu Atendimento</h1>
+
+    <p class="subtitle">
+      Sua opinião ajuda o Code & Ink Studio a melhorar cada experiência.
+    </p>
+
+    <!-- FORM -->
+    <form>
+
+      <!-- NOME -->
+      <label for="nome">
+        Seu Nome
+      </label>
+
+      <input
+        type="text"
+        id="nome"
+        placeholder="Digite seu nome"
+        required
+      >
+
+      <!-- TATUADOR -->
+      <label for="tatuador">
+        Tatuador
+      </label>
+
+      <select id="tatuador" required>
+
+        <option value="">
+          Selecione
+        </option>
+
+        <option>
+          Rafael
+        </option>
+
+        <option>
+          Marina
+        </option>
+
+        <option>
+          Caio
+        </option>
+
+        <option>
+          Yumi
+        </option>
+
+      </select>
+
+      <!-- ESTRELAS -->
+      <label>
+        Avaliação
+      </label>
+
+      <div class="stars">
+
+        <input type="radio" name="star" id="star5">
+        <label for="star5">★</label>
+
+        <input type="radio" name="star" id="star4">
+        <label for="star4">★</label>
+
+        <input type="radio" name="star" id="star3">
+        <label for="star3">★</label>
+
+        <input type="radio" name="star" id="star2">
+        <label for="star2">★</label>
+
+        <input type="radio" name="star" id="star1">
+        <label for="star1">★</label>
+
+      </div>
+
+      <!-- NOTA -->
+      <label for="nota">
+        Nota (1 a 10)
+      </label>
+
+      <input
+        type="number"
+        id="nota"
+        min="1"
+        max="10"
+        placeholder="Digite sua nota"
+        required
+      >
+
+      <!-- DESCRIÇÃO -->
+      <label for="descricao">
+        Descreva sua experiência
+      </label>
+
+      <textarea
+        id="descricao"
+        rows="6"
+        placeholder="Conte como foi seu atendimento..."
+        required
+      ></textarea>
+
+      <!-- BOTÃO -->
+      <button type="submit">
+        Enviar Feedback
+      </button>
+
+    </form>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+
+    © 2026 Code & Ink Studio - Todos os direitos reservados.
+
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,196 @@
+/* RESET */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+/* BODY */
+body{
+  background:#0f0f12;
+  color:#eaeaea;
+  min-height:100vh;
+  padding:40px;
+}
+
+/* HEADER */
+header{
+  margin-bottom:30px;
+}
+
+header h1{
+  text-align:center;
+  color:#ff2d55;
+  margin-bottom:20px;
+}
+
+/* NAV */
+nav{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+  margin-bottom:20px;
+}
+
+nav a{
+  color:#cfcfcf;
+  text-decoration:none;
+  transition:0.3s;
+  font-weight:bold;
+}
+
+nav a:hover{
+  color:#ff2d55;
+}
+
+/* TÍTULO */
+.page-title{
+  text-align:center;
+  margin-bottom:30px;
+}
+
+.page-title h2{
+  color:#ff2d55;
+  margin-bottom:10px;
+}
+
+.page-title p{
+  color:#bdbdbd;
+}
+
+/* CARD */
+.card{
+  background:#1a1a20;
+  border:1px solid #2a2a33;
+  border-radius:12px;
+  padding:25px;
+  margin-bottom:20px;
+  box-shadow:0 0 20px rgba(255,45,85,0.12);
+}
+
+/* NOME */
+.card h3{
+  color:#ff2d55;
+  margin-bottom:15px;
+}
+
+/* INFOS */
+.info{
+  margin-bottom:10px;
+  color:#d1d1d1;
+  line-height:1.5;
+}
+
+.info strong{
+  color:#ffffff;
+}
+
+/* STATUS */
+.status{
+  display:inline-block;
+  margin-top:15px;
+  padding:8px 14px;
+  border-radius:8px;
+  font-size:13px;
+  font-weight:bold;
+  letter-spacing:0.5px;
+}
+
+/* STATUS PENDENTE */
+.pending{
+  background:#ffae00;
+  color:#111;
+}
+
+/* STATUS APROVADO */
+.approved{
+  background:#28c76f;
+  color:#fff;
+}
+
+/* STATUS RECUSADO */
+.rejected{
+  background:#ea5455;
+  color:#fff;
+}
+
+/* BOTÕES */
+.buttons{
+  display:flex;
+  gap:12px;
+  margin-top:20px;
+  flex-wrap:wrap;
+}
+
+button{
+  border:none;
+  padding:12px 18px;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:bold;
+  transition:0.3s;
+}
+
+/* BOTÃO APROVAR */
+.approve-btn{
+  background:#28c76f;
+  color:#fff;
+}
+
+.approve-btn:hover{
+  background:#22b863;
+  transform:translateY(-2px);
+}
+
+/* BOTÃO RECUSAR */
+.reject-btn{
+  background:#ea5455;
+  color:#fff;
+}
+
+.reject-btn:hover{
+  background:#d94344;
+  transform:translateY(-2px);
+}
+
+/* BOTÃO VER COMPROVANTE */
+.payment-btn{
+  background:#ff2d55;
+  color:#fff;
+}
+
+.payment-btn:hover{
+  background:#e0264c;
+  transform:translateY(-2px);
+}
+
+/* FOOTER */
+footer{
+  margin-top:40px;
+  text-align:center;
+  color:#888;
+  font-size:14px;
+}
+
+/* RESPONSIVO */
+@media(max-width:768px){
+
+  body{
+    padding:20px;
+  }
+
+  nav{
+    gap:12px;
+  }
+
+  .buttons{
+    flex-direction:column;
+  }
+
+  button{
+    width:100%;
+  }
+
+}

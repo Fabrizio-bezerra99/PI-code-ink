@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Pendentes - Code & Ink Studio</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:#0f0f12;
+      color:#fff;
+      padding:40px;
+    }
+
+    h1{
+      text-align:center;
+      color:#ff2d55;
+      margin-bottom:30px;
+    }
+
+    .card{
+      background:#1a1a20;
+      border:1px solid #2a2a33;
+      border-radius:12px;
+      padding:20px;
+      margin-bottom:20px;
+      box-shadow:0 0 15px rgba(255,45,85,0.1);
+    }
+
+    .card h2{
+      color:#ff2d55;
+      margin-bottom:10px;
+    }
+
+    .info{
+      margin:8px 0;
+      color:#d1d1d1;
+    }
+
+    .status{
+      display:inline-block;
+      background:#ffae00;
+      color:#000;
+      padding:6px 12px;
+      border-radius:6px;
+      font-weight:bold;
+      margin-top:10px;
+    }
+
+    .buttons{
+      margin-top:20px;
+      display:flex;
+      gap:10px;
+    }
+
+    button{
+      border:none;
+      padding:12px 18px;
+      border-radius:8px;
+      cursor:pointer;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    .approve{
+      background:#28c76f;
+      color:#fff;
+    }
+
+    .approve:hover{
+      transform:translateY(-2px);
+    }
+
+    .reject{
+      background:#ea5455;
+      color:#fff;
+    }
+
+    .reject:hover{
+      transform:translateY(-2px);
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <h1>Agendamentos Pendentes</h1>
+
+  <div class="card">
+
+    <h2>João Pedro</h2>
+
+    <p class="info"><strong>Tatuador:</strong> Rafael</p>
+
+    <p class="info"><strong>Estilo:</strong> Blackwork</p>
+
+    <p class="info"><strong>Data:</strong> 12/06/2026</p>
+
+    <p class="info"><strong>Horário:</strong> 14:00</p>
+
+    <p class="info">
+      <strong>Descrição:</strong>
+      Dragão oriental no braço
+    </p>
+
+    <span class="status">PENDENTE PAGAMENTO</span>
+
+    <div class="buttons">
+
+      <button class="approve">
+        Aprovar
+      </button>
+
+      <button class="reject">
+        Recusar
+      </button>
+
+    </div>
+
+  </div>
+
+</body>
+</html>

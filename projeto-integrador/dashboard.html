@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Dashboard Admin - Code & Ink Studio</title>
+
+  <link rel="stylesheet" href="proj/css/dashboard.css">
+</head>
+
+<body>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+
+    <h2>CODE & INK</h2>
+
+    <nav>
+
+      <a href="dashboard.html">Dashboard</a>
+      <a href="pendentes.html">Pendentes</a>
+      <a href="calendario.html">Calendário</a>
+      <a href="financeiro.html">Financeiro</a>
+      <a href="logout.html">Sair</a>
+
+    </nav>
+
+  </aside>
+
+  <!-- CONTEÚDO -->
+  <main class="main-content">
+
+    <!-- TOPO -->
+    <header class="topbar">
+
+      <h1>Painel Administrativo</h1>
+
+      <div class="admin-info">
+        <span>Administrador</span>
+      </div>
+
+    </header>
+
+    <!-- CARDS -->
+    <section class="cards">
+
+      <div class="card">
+        <h3>Agendamentos</h3>
+        <p>28</p>
+      </div>
+
+      <div class="card">
+        <h3>Clientes</h3>
+        <p>154</p>
+      </div>
+
+      <div class="card">
+        <h3>Faturamento</h3>
+        <p>R$ 12.400</p>
+      </div>
+
+      <div class="card">
+        <h3>Tatuadores</h3>
+        <p>6</p>
+      </div>
+
+    </section>
+
+    <!-- TABELA -->
+    <section class="table-section">
+
+      <h2>Próximos Agendamentos</h2>
+
+      <table>
+
+        <thead>
+
+          <tr>
+            <th>Cliente</th>
+            <th>Tatuador</th>
+            <th>Estilo</th>
+            <th>Data</th>
+            <th>Status</th>
+          </tr>
+
+        </thead>
+
+        <tbody>
+
+          <tr>
+            <td>Lucas Andrade</td>
+            <td>Rafael</td>
+            <td>Blackwork</td>
+            <td>26/05/2026</td>
+            <td class="confirmado">Confirmado</td>
+          </tr>
+
+          <tr>
+            <td>Marina Costa</td>
+            <td>Yumi</td>
+            <td>Oriental</td>
+            <td>27/05/2026</td>
+            <td class="pendente">Pendente</td>
+          </tr>
+
+          <tr>
+            <td>Pedro Lima</td>
+            <td>Caio</td>
+            <td>Old School</td>
+            <td>28/05/2026</td>
+            <td class="cancelado">Cancelado</td>
+          </tr>
+
+        </tbody>
+
+      </table>
+
+    </section>
+
+    <!-- ÁREA EXTRA -->
+    <section class="bottom-grid">
+
+      <!-- FINANCEIRO -->
+      <div class="box">
+
+        <h2>Resumo Financeiro</h2>
+
+        <p>Receita do mês:</p>
+        <strong>R$ 12.400</strong>
+
+        <hr>
+
+        <p>Despesas:</p>
+        <strong>R$ 3.200</strong>
+
+      </div>
+
+      <!-- TATUADORES -->
+      <div class="box">
+
+        <h2>Tatuadores Ativos</h2>
+
+        <ul>
+          <li>Rafael - Blackwork</li>
+          <li>Marina - Fine Line</li>
+          <li>Caio - Old School</li>
+          <li>Yumi - Oriental</li>
+        </ul>
+
+      </div>
+
+    </section>
+
+  </main>
+
+</body>
+</html>
