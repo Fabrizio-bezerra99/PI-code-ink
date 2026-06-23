@@ -1,0 +1,81 @@
+<section class="login-page relative overflow-hidden py-12 sm:py-16 lg:py-24">
+  <div class="login-orb login-orb--one" aria-hidden="true"></div>
+  <div class="login-orb login-orb--two" aria-hidden="true"></div>
+
+  <div class="container-page relative grid min-h-[calc(100vh_-_var(--header-height)_-_160px)] items-center gap-10 lg:grid-cols-[0.92fr_1.08fr]">
+    <aside class="hidden lg:block">
+      <span class="section-eyebrow">Área segura</span>
+      <h1 class="section-title mt-6 text-6xl">Acesse seu painel de agendamentos.</h1>
+      <p class="mt-6 max-w-xl text-lg leading-8 text-[var(--color-muted)]">
+        Uma tela de login visual, responsiva e pronta para receber autenticação real quando os services forem conectados.
+      </p>
+
+      <div class="mt-9 grid max-w-xl gap-4">
+        <div class="login-benefit">
+          <span>✓</span>
+          <div>
+            <strong>Histórico do cliente</strong>
+            <p>Acesso rápido a briefing, status e próximos horários.</p>
+          </div>
+        </div>
+        <div class="login-benefit">
+          <span>✓</span>
+          <div>
+            <strong>Experiência consistente</strong>
+            <p>Mesma identidade visual da home e dos serviços.</p>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <div class="mx-auto w-full max-w-[31rem]">
+      <div class="glass-panel rounded-[var(--radius-lg)] p-5 sm:p-7">
+        <div class="rounded-[1.45rem] border border-[var(--color-border)] bg-[rgba(18,13,11,0.42)] p-6 sm:p-8">
+          <div class="mb-8 text-center">
+            <span class="mx-auto grid h-14 w-14 place-items-center rounded-2xl bg-[var(--color-primary-soft)] text-2xl text-[var(--color-secondary)]">✦</span>
+            <h1 class="mt-5 font-[var(--font-display)] text-3xl font-black tracking-tight sm:text-4xl">Bem-vindo de volta</h1>
+            <p class="mt-3 text-sm leading-6 text-[var(--color-muted)]">Entre para acompanhar solicitações, portfólio e agendamentos.</p>
+          </div>
+
+          <form class="grid gap-5" aria-label="Formulário de login">
+            <label class="grid gap-2 text-sm font-bold text-[var(--color-muted)]">
+              E-mail
+              <input class="input-field" type="email" name="email" placeholder="voce@email.com" autocomplete="email" required>
+            </label>
+
+            <label class="grid gap-2 text-sm font-bold text-[var(--color-muted)]">
+              Senha
+              <input class="input-field" type="password" name="password" placeholder="Digite sua senha" autocomplete="current-password" required>
+            </label>
+
+            <div class="flex flex-wrap items-center justify-between gap-3 text-sm">
+              <label class="flex cursor-pointer items-center gap-2 text-[var(--color-muted)]">
+                <input type="checkbox" class="h-4 w-4 accent-[var(--color-primary)]">
+                Lembrar acesso
+              </label>
+              <a href="#" class="font-bold text-[var(--color-secondary)] no-underline hover:text-[var(--color-primary)]">Esqueci minha senha</a>
+            </div>
+
+            <button type="submit" class="btn-primary w-full border-0">Entrar</button>
+          </form>
+
+          <div class="my-7 flex items-center gap-3 text-xs font-bold uppercase tracking-[0.2em] text-[var(--color-subtle)]">
+            <span class="h-px flex-1 bg-[var(--color-border)]"></span>
+            ou
+            <span class="h-px flex-1 bg-[var(--color-border)]"></span>
+          </div>
+
+          <div class="grid gap-3 sm:grid-cols-2">
+            <button type="button" class="social-button">Google</button>
+            <button type="button" class="social-button">Instagram</button>
+          </div>
+
+          <p class="mt-7 text-center text-sm text-[var(--color-muted)]">
+            Ainda não tem conta?
+            <a routerLink="/agendamento" class="font-black text-[var(--color-secondary)] no-underline hover:text-[var(--color-primary)]">Comece pelo agendamento</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

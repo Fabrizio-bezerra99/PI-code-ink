@@ -1,3 +1,207 @@
-/* You can add global styles to this file, and also import other style files */
-
 @import 'tailwindcss';
+
+:root {
+  --font-body: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display: "Space Grotesk", Inter, ui-sans-serif, system-ui, sans-serif;
+
+  --color-bg: #120d0b;
+  --color-bg-soft: #1b1210;
+  --color-surface: #211815;
+  --color-surface-elevated: #2a1d18;
+  --color-card: rgba(255, 255, 255, 0.07);
+  --color-card-strong: rgba(255, 255, 255, 0.12);
+  --color-border: rgba(255, 255, 255, 0.14);
+  --color-text: #fff7ed;
+  --color-muted: #c9b8aa;
+  --color-subtle: #8f7c71;
+  --color-primary: #f97316;
+  --color-primary-dark: #c2410c;
+  --color-primary-soft: rgba(249, 115, 22, 0.16);
+  --color-secondary: #facc15;
+  --color-accent: #ef4444;
+  --color-success: #22c55e;
+
+  --radius-xs: 0.75rem;
+  --radius-sm: 1rem;
+  --radius-md: 1.35rem;
+  --radius-lg: 2rem;
+  --shadow-soft: 0 24px 80px rgba(0, 0, 0, 0.35);
+  --shadow-glow: 0 0 80px rgba(249, 115, 22, 0.22);
+  --header-height: 82px;
+  --transition-base: 220ms ease;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font-body);
+  color: var(--color-text);
+  background:
+    radial-gradient(circle at top left, rgba(249, 115, 22, 0.22), transparent 32rem),
+    radial-gradient(circle at bottom right, rgba(239, 68, 68, 0.16), transparent 30rem),
+    var(--color-bg);
+}
+
+body::selection {
+  color: var(--color-bg);
+  background: var(--color-secondary);
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+img,
+svg {
+  display: block;
+}
+
+.app-shell {
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.container-page {
+  width: min(1180px, calc(100% - 2rem));
+  margin-inline: auto;
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, var(--color-text), var(--color-primary) 48%, var(--color-secondary));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.glass-panel {
+  border: 1px solid var(--color-border);
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.035));
+  box-shadow: var(--shadow-soft);
+  backdrop-filter: blur(18px);
+}
+
+.btn-primary,
+.btn-secondary,
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  min-height: 3rem;
+  border-radius: 999px;
+  padding: 0.85rem 1.25rem;
+  font-weight: 800;
+  line-height: 1;
+  text-decoration: none;
+  transition: transform var(--transition-base), border-color var(--transition-base), background var(--transition-base), color var(--transition-base);
+}
+
+.btn-primary {
+  color: #1b0f08;
+  background: linear-gradient(135deg, var(--color-secondary), var(--color-primary));
+  box-shadow: var(--shadow-glow);
+}
+
+.btn-primary:hover,
+.btn-secondary:hover,
+.btn-ghost:hover {
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  background: var(--color-card);
+}
+
+.btn-secondary:hover,
+.btn-ghost:hover {
+  border-color: rgba(249, 115, 22, 0.55);
+  background: var(--color-primary-soft);
+}
+
+.btn-ghost {
+  min-height: 2.55rem;
+  padding: 0.7rem 1rem;
+  color: var(--color-muted);
+  border: 1px solid transparent;
+}
+
+.section-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1px solid rgba(249, 115, 22, 0.26);
+  border-radius: 999px;
+  padding: 0.45rem 0.75rem;
+  color: var(--color-secondary);
+  background: var(--color-primary-soft);
+  font-size: 0.78rem;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-weight: 900;
+  letter-spacing: -0.055em;
+  line-height: 0.96;
+}
+
+.card-hover {
+  transition: transform var(--transition-base), border-color var(--transition-base), background var(--transition-base), box-shadow var(--transition-base);
+}
+
+.card-hover:hover {
+  transform: translateY(-6px);
+  border-color: rgba(249, 115, 22, 0.48);
+  background: var(--color-card-strong);
+  box-shadow: var(--shadow-glow);
+}
+
+.input-field {
+  width: 100%;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.07);
+  color: var(--color-text);
+  outline: none;
+  padding: 0.95rem 1rem;
+  transition: border-color var(--transition-base), background var(--transition-base), box-shadow var(--transition-base);
+}
+
+.input-field::placeholder {
+  color: var(--color-subtle);
+}
+
+.input-field:focus {
+  border-color: rgba(250, 204, 21, 0.62);
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 0 4px rgba(249, 115, 22, 0.11);
+}
+
+@media (max-width: 768px) {
+  :root {
+    --header-height: 72px;
+  }
+
+  .container-page {
+    width: min(100% - 1.25rem, 1180px);
+  }
+}

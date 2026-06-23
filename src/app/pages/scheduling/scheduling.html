@@ -1,0 +1,116 @@
+<section class="schedule-page relative overflow-hidden py-14 sm:py-20 lg:py-24">
+  <div class="container-page relative grid gap-10 lg:grid-cols-[0.92fr_1.08fr] lg:items-start">
+    <div class="lg:sticky lg:top-28">
+      <span class="section-eyebrow">Agendamento</span>
+      <h1 class="section-title mt-6 text-5xl sm:text-6xl">Conte sua ideia sem complicação.</h1>
+      <p class="mt-6 max-w-xl text-lg leading-8 text-[var(--color-muted)]">
+        Formulário visual e estático para simular a captação de orçamento. Ele não chama API nem altera services.
+      </p>
+
+      <div class="mt-8 grid gap-4">
+        <div class="schedule-step">
+          <span>1</span>
+          <div>
+            <strong>Preencha o briefing</strong>
+            <p>Informações básicas para entender o projeto.</p>
+          </div>
+        </div>
+        <div class="schedule-step">
+          <span>2</span>
+          <div>
+            <strong>Receba uma proposta</strong>
+            <p>Retorno estimado com duração, artista e valor base.</p>
+          </div>
+        </div>
+        <div class="schedule-step">
+          <span>3</span>
+          <div>
+            <strong>Confirme a sessão</strong>
+            <p>Depois é só entrar na área do cliente e acompanhar.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="glass-panel rounded-[var(--radius-lg)] p-5 sm:p-7">
+      <form class="grid gap-6 rounded-[1.45rem] border border-[var(--color-border)] bg-[rgba(18,13,11,0.45)] p-5 sm:p-8" aria-label="Formulário de agendamento">
+        <div class="grid gap-5 sm:grid-cols-2">
+          <label class="field-label">
+            Nome
+            <input class="input-field" type="text" name="name" placeholder="Seu nome" autocomplete="name" required>
+          </label>
+          <label class="field-label">
+            WhatsApp
+            <input class="input-field" type="tel" name="phone" placeholder="(00) 00000-0000" autocomplete="tel" required>
+          </label>
+        </div>
+
+        <div class="grid gap-5 sm:grid-cols-2">
+          <label class="field-label">
+            Serviço
+            <select class="input-field" name="service" required>
+              <option value="">Selecione</option>
+              <option>Tatuagem autoral</option>
+              <option>Fine line</option>
+              <option>Blackwork</option>
+              <option>Cover-up</option>
+              <option>Retoque</option>
+            </select>
+          </label>
+          <label class="field-label">
+            Região do corpo
+            <input class="input-field" type="text" name="bodyArea" placeholder="Braço, costela, perna..." required>
+          </label>
+        </div>
+
+        <div class="grid gap-5 sm:grid-cols-2">
+          <label class="field-label">
+            Tamanho aproximado
+            <select class="input-field" name="size" required>
+              <option value="">Selecione</option>
+              <option>Pequena</option>
+              <option>Média</option>
+              <option>Grande</option>
+              <option>Fechamento / várias sessões</option>
+            </select>
+          </label>
+          <label class="field-label">
+            Melhor período
+            <select class="input-field" name="period" required>
+              <option value="">Selecione</option>
+              <option>Manhã</option>
+              <option>Tarde</option>
+              <option>Noite</option>
+              <option>Fim de semana</option>
+            </select>
+          </label>
+        </div>
+
+        <label class="field-label">
+          Conte sua ideia
+          <textarea class="input-field min-h-36 resize-y" name="idea" placeholder="Descreva estilo, referências, tamanho, localização e qualquer detalhe importante." required></textarea>
+        </label>
+
+        <div class="grid gap-3 rounded-[var(--radius-md)] border border-[var(--color-border)] bg-[var(--color-card)] p-4">
+          <span class="text-sm font-black uppercase tracking-[0.16em] text-[var(--color-secondary)]">Preferência de estilo</span>
+          <div class="flex flex-wrap gap-2">
+            <label class="chip"><input type="checkbox" name="style" value="fine-line"> Fine line</label>
+            <label class="chip"><input type="checkbox" name="style" value="blackwork"> Blackwork</label>
+            <label class="chip"><input type="checkbox" name="style" value="realismo"> Realismo</label>
+            <label class="chip"><input type="checkbox" name="style" value="colorida"> Colorida</label>
+          </div>
+        </div>
+
+        <label class="flex cursor-pointer items-start gap-3 text-sm leading-6 text-[var(--color-muted)]">
+          <input type="checkbox" class="mt-1 h-4 w-4 accent-[var(--color-primary)]" required>
+          Autorizo o uso dessas informações para receber uma proposta de orçamento. Este formulário é apenas visual no front-end.
+        </label>
+
+        <div class="flex flex-col gap-3 sm:flex-row">
+          <button type="submit" class="btn-primary flex-1 border-0">Enviar briefing</button>
+          <a routerLink="/servicos" class="btn-secondary">Voltar aos serviços</a>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>

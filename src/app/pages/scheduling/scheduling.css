@@ -1,0 +1,79 @@
+.schedule-page {
+  background:
+    radial-gradient(circle at 85% 10%, rgba(249, 115, 22, 0.18), transparent 28rem),
+    radial-gradient(circle at 5% 80%, rgba(250, 204, 21, 0.1), transparent 30rem);
+}
+
+.schedule-step {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1rem;
+  align-items: start;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-card);
+  padding: 1rem;
+}
+
+.schedule-step > span {
+  display: grid;
+  width: 2.5rem;
+  height: 2.5rem;
+  place-items: center;
+  border-radius: 999px;
+  color: var(--color-bg);
+  background: linear-gradient(135deg, var(--color-secondary), var(--color-primary));
+  font-weight: 950;
+}
+
+.schedule-step strong {
+  display: block;
+  font-family: var(--font-display);
+}
+
+.schedule-step p {
+  margin-top: 0.3rem;
+  color: var(--color-muted);
+  line-height: 1.65;
+}
+
+.field-label {
+  display: grid;
+  gap: 0.55rem;
+  color: var(--color-muted);
+  font-size: 0.9rem;
+  font-weight: 850;
+}
+
+.field-label select.input-field {
+  color: var(--color-text);
+}
+
+.field-label select.input-field option {
+  color: #1f130e;
+}
+
+.chip {
+  display: inline-flex;
+  cursor: pointer;
+  align-items: center;
+  gap: 0.45rem;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  padding: 0.65rem 0.85rem;
+  color: var(--color-muted);
+  background: rgba(255, 255, 255, 0.05);
+  font-size: 0.9rem;
+  font-weight: 850;
+  transition: color var(--transition-base), background var(--transition-base), border-color var(--transition-base);
+}
+
+.chip:has(input:checked) {
+  color: var(--color-text);
+  border-color: rgba(249, 115, 22, 0.56);
+  background: var(--color-primary-soft);
+}
+
+.chip input {
+  accent-color: var(--color-primary);
+}
